@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Creative Portfolio • Your Name</title>
+  <meta name="description" content="A modern, responsive portfolio showcasing projects, skills and contact information." />
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#g)" />
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#7b2ff7"/>
+              <stop offset="1" stop-color="#2dd4bf"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="brand">YourName</span>
+      </a>
+
+      <nav class="nav">
+        <button class="menu-toggle" aria-label="Toggle navigation">
+          <span class="hamburger"></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1 class="reveal">Hi, I'm <span class="accent">Your Name</span></h1>
+          <p class="lead reveal">I design and build beautiful, accessible web experiences. I focus on clean code, delightful UI, and measurable results.</p>
+          <div class="cta reveal">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-card reveal">
+          <div class="profile">
+            <div class="avatar" aria-hidden="true"></div>
+            <h3>Available for freelance &amp; full-time</h3>
+            <p>Front-end developer • UI/UX enthusiast • JS &amp; CSS lover</p>
+            <div class="socials">
+              <a href="#" aria-label="Twitter">T</a>
+              <a href="#" aria-label="GitHub">G</a>
+              <a href="#" aria-label="LinkedIn">L</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid reveal-grid">
+          <div class="about-text">
+            <p>I’m a front-end developer with a passion for crafting performant, accessible and visually appealing interfaces. I enjoy turning complex problems into simple, elegant solutions.</p>
+
+            <ul class="skills">
+              <li>HTML &amp; Semantic Markup</li>
+              <li>Modern CSS (Flexbox, Grid, Animations)</li>
+              <li>Responsive Design &amp; Accessibility</li>
+              <li>JavaScript (ES6+), DOM, Fetch API</li>
+            </ul>
+          </div>
+          <div class="about-stats">
+            <div class="stat card">
+              <h3>5+</h3>
+              <p>Years Experience</p>
+            </div>
+            <div class="stat card">
+              <h3>50+</h3>
+              <p>Projects Delivered</p>
+            </div>
+            <div class="stat card">
+              <h3>20+</h3>
+              <p>Happy Clients</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects section">
+      <div class="container">
+        <h2 class="section-title">Selected Projects</h2>
+        <div class="projects-grid reveal-grid">
+          <article class="project card">
+            <div class="project-media"></div>
+            <h3>Interactive Dashboard</h3>
+            <p>Custom dashboard with charts, filtering and realtime updates.</p>
+            <a class="project-link" href="#">Case study →</a>
+          </article>
+
+          <article class="project card">
+            <div class="project-media"></div>
+            <h3>Marketing Landing</h3>
+            <p>High-conversion landing page with A/B tested copy and performance optimizations.</p>
+            <a class="project-link" href="#">Case study →</a>
+          </article>
+
+          <article class="project card">
+            <div class="project-media"></div>
+            <h3>Design System</h3>
+            <p>Component library and tokens to streamline product UI.</p>
+            <a class="project-link" href="#">Case study →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section">
+      <div class="container">
+        <h2 class="section-title">Let's talk</h2>
+        <div class="contact-grid reveal-grid">
+          <form id="contactForm" class="contact-form card">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <button type="submit" class="btn primary">Send Message</button>
+            <p id="formMessage" class="form-message" aria-live="polite"></p>
+          </form>
+
+          <div class="contact-info card">
+            <h3>Contact</h3>
+            <p>Email: hello@yourname.com</p>
+            <p>Location: Remote</p>
+            <p>Open to freelance &amp; full-time</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name. Built with ❤️ and modern CSS.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
